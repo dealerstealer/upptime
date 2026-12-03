@@ -1,31 +1,73 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Upptime config for Micro-API Lab
+# Every check goes through the real RapidAPI gateway, exactly like a paying customer.
+# $RAPIDAPI_KEY is a GitHub repository secret (Settings -> Secrets -> Actions); it is never stored in this file.
+
+owner: dealerstealer
+repo: upptime
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Worker health (direct)
+    url: https://microlab-api.dealerstealer-teter.workers.dev/health
+
+  - name: VIN Report API
+    url: https://vin-report-api-specs-recalls-complaints.p.rapidapi.com/vin/1HGCM82633A004352?recalls=false&complaints=false
+    headers:
+      - "X-RapidAPI-Key: $RAPIDAPI_KEY"
+      - "X-RapidAPI-Host: vin-report-api-specs-recalls-complaints.p.rapidapi.com"
+
+  - name: SEC Company Report API
+    url: https://sec-company-report-api-insider-trades-8-k-financials.p.rapidapi.com/sec/AAPL?insiders=false&events=false&financials=false
+    headers:
+      - "X-RapidAPI-Key: $RAPIDAPI_KEY"
+      - "X-RapidAPI-Host: sec-company-report-api-insider-trades-8-k-financials.p.rapidapi.com"
+
+  - name: Car Shipping Cost API
+    url: https://car-shipping-cost-estimate-api-us-zip-to-zip.p.rapidapi.com/shipping?from=29418&to=07102
+    headers:
+      - "X-RapidAPI-Key: $RAPIDAPI_KEY"
+      - "X-RapidAPI-Host: car-shipping-cost-estimate-api-us-zip-to-zip.p.rapidapi.com"
+
+  - name: Barcode and ISBN Validator API
+    url: https://barcode-and-isbn-validator-api-upc-ean-gtin-isbn-issn.p.rapidapi.com/code/036000291452
+    headers:
+      - "X-RapidAPI-Key: $RAPIDAPI_KEY"
+      - "X-RapidAPI-Host: barcode-and-isbn-validator-api-upc-ean-gtin-isbn-issn.p.rapidapi.com"
+
+  - name: Federal Register Search API
+    url: https://federal-register-search-api-us-rules-and-comment-deadlines.p.rapidapi.com/federal-register?keyword=vehicle&limit=1
+    headers:
+      - "X-RapidAPI-Key: $RAPIDAPI_KEY"
+      - "X-RapidAPI-Host: federal-register-search-api-us-rules-and-comment-deadlines.p.rapidapi.com"
+
+  - name: NHTSA Vehicle Recall Feed API
+    url: https://nhtsa-vehicle-recall-feed-api-new-us-recalls-by-date.p.rapidapi.com/vehicle-recalls?limit=1
+    headers:
+      - "X-RapidAPI-Key: $RAPIDAPI_KEY"
+      - "X-RapidAPI-Host: nhtsa-vehicle-recall-feed-api-new-us-recalls-by-date.p.rapidapi.com"
+
+  - name: Product Recalls API
+    url: https://product-recalls-api-cpsc-fda-food-drugs-devices.p.rapidapi.com/recalls?q=stroller&sources=cpsc&limit=1
+    headers:
+      - "X-RapidAPI-Key: $RAPIDAPI_KEY"
+      - "X-RapidAPI-Host: product-recalls-api-cpsc-fda-food-drugs-devices.p.rapidapi.com"
+
+# Check every 30 minutes (gentle on RapidAPI quota and on the free government data sources)
+workflowSchedule:
+  uptime: "*/30 * * * *"
+  responseTime: "0 23 * * *"
+  graphs: "0 0 * * *"
+  summary: "0 0 * * *"
+  staticSite: "0 1 * * *"
+  updateTemplate: "0 0 * * *"
+  updates: "0 3 * * *"
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  baseUrl: /upptime
+  name: Micro-API Lab Status
+  introTitle: "**Micro-API Lab** API status"
+  introMessage: Live status of all Micro-API Lab APIs, checked every 30 minutes.
   navbar:
     - title: Status
       href: /
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
