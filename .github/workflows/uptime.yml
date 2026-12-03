@@ -54,4 +54,4 @@ jobs:
         env:
           GH_PAT: ${{ steps.app_token.outputs.token || secrets.GH_PAT || github.token }}
           # Configure the secret allowlist in .upptimerc.yml; do not edit this workflow directly.
-          SECRETS_CONTEXT: '{"RAPIDAPI_KEY":${{ toJson(secrets.RAPIDAPI_KEY) }}}'
+          SECRETS_CONTEXT: '{"RAPIDAPI_KEY":${{ toJson(secrets.RAPIDAPI_KEY) }},"ZYLA_SECRET":${{ toJson(secrets.ZYLA_SECRET) }}}'
