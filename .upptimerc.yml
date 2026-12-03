@@ -5,6 +5,10 @@
 owner: dealerstealer
 repo: upptime
 
+# Secrets allowed in urls/headers
+secrets:
+  - RAPIDAPI_KEY
+
 sites:
   - name: Worker health (direct)
     url: https://microlab-api.dealerstealer-teter.workers.dev/health
