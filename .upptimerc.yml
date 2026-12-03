@@ -8,6 +8,7 @@ repo: upptime
 # Secrets allowed in urls/headers
 secrets:
   - RAPIDAPI_KEY
+  - ZYLA_SECRET
 
 sites:
   - name: Worker health (direct)
@@ -54,6 +55,32 @@ sites:
     headers:
       - "X-RapidAPI-Key: $RAPIDAPI_KEY"
       - "X-RapidAPI-Host: product-recalls-api-cpsc-fda-food-drugs-devices.p.rapidapi.com"
+
+  # Zyla: same server, checked with the secret Zyla sends
+  - name: VIN Report API (Zyla route)
+    url: https://microlab-api.dealerstealer-teter.workers.dev/vin/1HGCM82633A004352?recalls=false&complaints=false
+    headers:
+      - "X-Zyla-Secret: $ZYLA_SECRET"
+
+  - name: SEC Company Report API (Zyla route)
+    url: https://microlab-api.dealerstealer-teter.workers.dev/sec/AAPL?insiders=false&events=false&financials=false
+    headers:
+      - "X-Zyla-Secret: $ZYLA_SECRET"
+
+  - name: Car Shipping Cost API (Zyla route)
+    url: https://microlab-api.dealerstealer-teter.workers.dev/shipping?from=29418&to=07102
+    headers:
+      - "X-Zyla-Secret: $ZYLA_SECRET"
+
+  - name: NHTSA Vehicle Recall Feed API (Zyla route)
+    url: https://microlab-api.dealerstealer-teter.workers.dev/vehicle-recalls?limit=1
+    headers:
+      - "X-Zyla-Secret: $ZYLA_SECRET"
+
+  - name: Product Recalls API (Zyla route)
+    url: https://microlab-api.dealerstealer-teter.workers.dev/recalls?q=stroller&sources=cpsc&limit=1
+    headers:
+      - "X-Zyla-Secret: $ZYLA_SECRET"
 
 # Check every 30 minutes (gentle on RapidAPI quota and on the free government data sources)
 workflowSchedule:
