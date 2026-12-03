@@ -1,7 +1,7 @@
 url: https://product-recalls-api-cpsc-fda-food-drugs-devices.p.rapidapi.com/recalls?q=stroller&sources=cpsc&limit=1
 status: up
 code: 200
-responseTime: 36345
-lastUpdated: 2026-12-03T16:21:13.439Z
+responseTime: 2249
+lastUpdated: 2026-12-03T17:00:38.002Z
 startTime: 2026-12-03T15:57:55.204Z
 generator: Upptime <https://github.com/upptime/upptime>
