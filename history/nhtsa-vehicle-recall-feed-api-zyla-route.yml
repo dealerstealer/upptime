@@ -1,7 +1,7 @@
 url: https://microlab-api.dealerstealer-teter.workers.dev/vehicle-recalls?limit=1
-status: down
-code: 502
-responseTime: 253
-lastUpdated: 2026-12-07T15:39:16.055Z
+status: up
+code: 200
+responseTime: 80
+lastUpdated: 2026-12-07T16:54:07.629Z
 startTime: 2026-12-03T17:01:26.285Z
 generator: Upptime <https://github.com/upptime/upptime>
