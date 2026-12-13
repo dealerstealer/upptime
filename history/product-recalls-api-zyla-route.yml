@@ -1,7 +1,7 @@
 url: https://microlab-api.dealerstealer-teter.workers.dev/recalls?q=stroller&sources=cpsc&limit=1
 status: up
 code: 200
-responseTime: 75
-lastUpdated: 2026-12-12T23:58:29.725Z
+responseTime: 55
+lastUpdated: 2026-12-13T23:55:41.527Z
 startTime: 2026-12-03T17:01:42.792Z
 generator: Upptime <https://github.com/upptime/upptime>
