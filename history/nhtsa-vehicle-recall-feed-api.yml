@@ -1,7 +1,7 @@
 url: https://nhtsa-vehicle-recall-feed-api-new-us-recalls-by-date.p.rapidapi.com/vehicle-recalls?limit=1
 status: up
 code: 200
-responseTime: 947
-lastUpdated: 2026-12-16T23:27:50.166Z
+responseTime: 715
+lastUpdated: 2026-12-17T23:27:54.811Z
 startTime: 2026-12-03T15:57:39.230Z
 generator: Upptime <https://github.com/upptime/upptime>
