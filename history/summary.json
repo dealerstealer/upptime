@@ -216,20 +216,20 @@
     "url": "https://microlab-api.dealerstealer-teter.workers.dev/vehicle-recalls?limit=1",
     "icon": "https://icons.duckduckgo.com/ip3/microlab-api.dealerstealer-teter.workers.dev.ico",
     "slug": "nhtsa-vehicle-recall-feed-api-zyla-route",
-    "status": "down",
-    "uptime": "99.68%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.68%",
-    "uptimeYear": "99.68%",
-    "time": 707,
+    "status": "up",
+    "uptime": "99.53%",
+    "uptimeDay": "97.56%",
+    "uptimeWeek": "99.65%",
+    "uptimeMonth": "99.53%",
+    "uptimeYear": "99.53%",
+    "time": 694,
     "timeDay": 407,
-    "timeWeek": 576,
-    "timeMonth": 707,
-    "timeYear": 707,
+    "timeWeek": 557,
+    "timeMonth": 694,
+    "timeYear": 694,
     "dailyMinutesDown": {
       "2026-12-07": 75,
-      "2026-12-19": 0
+      "2026-12-19": 35
     }
   },
   {
