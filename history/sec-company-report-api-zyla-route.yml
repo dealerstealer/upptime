@@ -1,7 +1,7 @@
 url: https://microlab-api.dealerstealer-teter.workers.dev/sec/AAPL?insiders=false&events=false&financials=false
-status: down
-code: 502
-responseTime: 15081
-lastUpdated: 2026-12-22T07:56:35.701Z
+status: up
+code: 200
+responseTime: 256
+lastUpdated: 2026-12-22T08:44:03.668Z
 startTime: 2026-12-03T17:00:54.444Z
 generator: Upptime <https://github.com/upptime/upptime>
