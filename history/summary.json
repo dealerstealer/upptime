@@ -180,20 +180,21 @@
     "url": "https://microlab-api.dealerstealer-teter.workers.dev/sec/AAPL?insiders=false&events=false&financials=false",
     "icon": "https://icons.duckduckgo.com/ip3/microlab-api.dealerstealer-teter.workers.dev.ico",
     "slug": "sec-company-report-api-zyla-route",
-    "status": "down",
-    "uptime": "98.93%",
-    "uptimeDay": "83.56%",
-    "uptimeWeek": "96.90%",
-    "uptimeMonth": "98.93%",
-    "uptimeYear": "98.93%",
-    "time": 2888,
-    "timeDay": 7980,
-    "timeWeek": 5889,
-    "timeMonth": 2888,
-    "timeYear": 2888,
+    "status": "up",
+    "uptime": "98.78%",
+    "uptimeDay": "83.58%",
+    "uptimeWeek": "96.46%",
+    "uptimeMonth": "98.78%",
+    "uptimeYear": "98.78%",
+    "time": 2811,
+    "timeDay": 6911,
+    "timeWeek": 5530,
+    "timeMonth": 2811,
+    "timeYear": 2811,
     "dailyMinutesDown": {
       "2026-12-22": 76,
-      "2026-12-23": 235
+      "2026-12-23": 236,
+      "2026-12-24": 43
     }
   },
   {
