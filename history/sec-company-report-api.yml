@@ -1,7 +1,7 @@
 url: https://sec-company-report-api-insider-trades-8-k-financials.p.rapidapi.com/sec/AAPL?insiders=false&events=false&financials=false
 status: up
 code: 200
-responseTime: 361
-lastUpdated: 2026-12-23T23:30:51.508Z
+responseTime: 261
+lastUpdated: 2026-12-24T23:33:26.671Z
 startTime: 2026-12-03T15:56:31.856Z
 generator: Upptime <https://github.com/upptime/upptime>
