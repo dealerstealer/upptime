@@ -1,7 +1,7 @@
 url: https://vin-report-api-specs-recalls-complaints.p.rapidapi.com/vin/1HGCM82633A004352?recalls=false&complaints=false
 status: up
 code: 200
-responseTime: 140
-lastUpdated: 2026-12-29T23:29:28.447Z
+responseTime: 1004
+lastUpdated: 2026-12-30T23:30:36.832Z
 startTime: 2026-12-03T15:56:15.850Z
 generator: Upptime <https://github.com/upptime/upptime>
